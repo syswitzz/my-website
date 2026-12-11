@@ -23,13 +23,13 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: min(320px, 100vw);
   margin: 0;
   overflow-x: hidden;
   background: var(--bg);
   color: var(--text);
   font-family: "DM Sans", system-ui, sans-serif;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -103,7 +103,7 @@ main {
 .site-header nav a,
 .footer-links a {
   color: var(--muted);
-  font-size: .82rem;
+  font-size: .86rem;
   text-decoration: none;
   transition: color .2s ease;
 }
@@ -145,7 +145,7 @@ main {
 .visual-caption,
 .hero-bottom {
   font-family: var(--mono);
-  font-size: .65rem;
+  font-size: .72rem;
   letter-spacing: .12em;
 }
 
@@ -402,7 +402,7 @@ h1 span,
 .section-content p {
   margin-bottom: 1rem;
   color: #d6ddda;
-  font-size: 1rem;
+  font-size: 1.04rem;
   line-height: 1.9;
 }
 
@@ -416,7 +416,7 @@ h1 span,
   gap: .7rem;
   margin-top: 1.8rem;
   color: var(--accent) !important;
-  font-size: .82rem !important;
+  font-size: .9rem !important;
 }
 
 .section-heading-row {
@@ -429,7 +429,7 @@ h1 span,
 .text-link {
   margin-bottom: .2rem;
   color: var(--muted);
-  font-size: .8rem;
+  font-size: .88rem;
   text-decoration: none;
 }
 
@@ -629,11 +629,11 @@ h1 span,
   border: 1px solid var(--line);
   border-radius: 3px;
   color: #b2bcb8;
-  font: .67rem var(--mono);
+  font: .78rem var(--mono);
 }
 
 .project-meta span {
-  padding: .22rem .45rem;
+  padding: .28rem .55rem;
 }
 
 .project-link {
@@ -642,7 +642,7 @@ h1 span,
   gap: .5rem;
   margin-right: 1rem;
   color: var(--muted);
-  font-size: .75rem;
+  font-size: .86rem;
   text-decoration: none;
   transition: color .2s ease;
 }
@@ -661,18 +661,18 @@ h1 span,
 .toolkit-group h3 {
   margin-bottom: .75rem;
   color: var(--muted);
-  font: 400 .72rem var(--mono);
+  font: 400 .86rem var(--mono);
   letter-spacing: .04em;
 }
 
 .tag-list {
   display: flex;
   flex-wrap: wrap;
-  gap: .45rem;
+  gap: .55rem;
 }
 
 .tag-list span {
-  padding: .38rem .55rem;
+  padding: .48rem .68rem;
   background: rgba(255, 255, 255, .018);
 }
 
@@ -684,7 +684,7 @@ h1 span,
 .tag-learning i {
   padding-left: .35rem;
   color: #879777;
-  font-size: .58rem;
+  font-size: .68rem;
   font-style: normal;
 }
 
@@ -701,7 +701,7 @@ h1 span,
 
 .hobby-links a {
   display: flex;
-  min-height: 58px;
+  min-height: 62px;
   align-items: center;
   justify-content: space-between;
   gap: .5rem;
@@ -709,7 +709,7 @@ h1 span,
   border: 1px solid var(--line);
   border-radius: 4px;
   color: var(--text);
-  font-size: .8rem;
+  font-size: .9rem;
   text-decoration: none;
   transition: border-color .2s ease, background .2s ease;
 }
@@ -721,7 +721,7 @@ h1 span,
 
 .hobby-links a span:last-child {
   color: var(--faint);
-  font: .61rem var(--mono);
+  font: .72rem var(--mono);
   white-space: nowrap;
 }
 
@@ -757,7 +757,7 @@ h1 span,
   gap: 1rem;
   border-top: 1px solid var(--line);
   color: var(--faint);
-  font-size: .7rem;
+  font-size: .78rem;
 }
 
 .footer-links {
@@ -771,13 +771,13 @@ h1 span,
 }
 
 .footer-links .social-icon {
-  width: 16px;
-  height: 16px;
+  width: 19px;
+  height: 19px;
 }
 
 .footer-links a,
 .back-to-top {
-  font-size: .7rem;
+  font-size: .84rem;
 }
 
 .back-to-top {
@@ -806,7 +806,7 @@ h1 span,
   }
 
   .site-header nav a {
-    font-size: .75rem;
+    font-size: .82rem;
   }
 
   .site-header nav .nav-contact {
@@ -874,7 +874,7 @@ h1 span,
 
 @media (max-width: 520px) {
   body {
-    font-size: 14px;
+    font-size: 15px;
   }
 
   .site-header,
@@ -883,11 +883,11 @@ h1 span,
   }
 
   .site-header nav {
-    gap: .75rem;
+    gap: .65rem;
   }
 
   .site-header nav a {
-    font-size: .69rem;
+    font-size: .76rem;
   }
 
   .site-header nav a:nth-child(3) {
@@ -904,12 +904,12 @@ h1 span,
   }
 
   .hero-description {
-    font-size: .94rem;
+    font-size: 1rem;
   }
 
   .hero-bottom {
     bottom: 1.2rem;
-    font-size: .56rem;
+    font-size: .64rem;
   }
 
   .section-heading h2 {
@@ -940,6 +940,11 @@ h1 span,
     min-height: 170px;
   }
 
+  .project-type,
+  .project-number {
+    font-size: .68rem;
+  }
+
   .toolkit-content {
     gap: 1.4rem;
   }
@@ -956,7 +961,7 @@ h1 span,
     order: 3;
     width: 100%;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 1.1rem 1.35rem;
   }
 
   .back-to-top {
